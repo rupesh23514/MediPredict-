@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Artifacts (retrain locally)
+artifacts/
+
+# MLflow runs
+mlruns/
+
+# Logs
+logs/
+
+# Database
+storage/*.db
+storage/users/
+
+# Legacy user-generated data
+Prototype101/users/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Legacy temp
+Prototype101/temp
